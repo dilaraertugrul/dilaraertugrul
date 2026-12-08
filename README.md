@@ -16,7 +16,9 @@ Java · C# · Python
 
 I am a fourth-year Computer Engineering student at Fırat University with a focus on software development. I build desktop and console applications in Java and C#, and use this profile to document my projects and progress.
 
-I am an active member of the Huawei Student Developers (HSD) community, and I plan to specialize in mobile development and artificial intelligence.
+In the Huawei Student Developers (HSD) community, I worked actively on the Events and Sponsorship Committee and later served as Vice President, taking on a leadership role in the team.
+
+Going forward, I plan to specialize in mobile development and artificial intelligence.
 
 ## Areas of Interest
 
@@ -36,14 +38,3 @@ I am an active member of the Huawei Student Developers (HSD) community, and I pl
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
-
-## GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilaraertugrul&show_icons=true&hide_border=true&theme=default" height="160" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilaraertugrul&layout=compact&hide_border=true&theme=default" height="160" alt="Top languages"/>
-</p>
-
-## Contact
-
-I am open to internship opportunities and collaboration on software projects. The best way to reach me is via [LinkedIn](https://www.linkedin.com/in/dilara-ertugrul/) or [email](mailto:dilaraertugrul05@gmail.com).
